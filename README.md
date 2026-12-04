@@ -190,6 +190,7 @@ The analysis is done in a single Jupyter Notebook using **Pandas, NumPy, Matplot
 
 - GitHub: [@riteshnile28](https://github.com/riteshnile28)
 - Email: riteshnile28@gmail.com
+- Linkedin: https://www.linkedin.com/in/ritesh-nile28/
 - Location: Pune, Maharashtra, India
 
 ⭐ If you found this project useful, consider giving it a star!
